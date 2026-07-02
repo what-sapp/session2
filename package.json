@@ -1,6 +1,6 @@
 {
     "description": "Bwm xmd scanner by Ibrahim Adams",
-    "main": "./keith.js",
+    "main": "./index.js",
   "engines" : { 
     "npm" : ">=9.7.2",
     "node" : ">=20.0.0"
